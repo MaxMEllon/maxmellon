@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://me1on.dev"><img src="https://img.shields.io/badge/Blog-me1on.dev-ff69b4?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
+  <a href="https://melocil.de"><img src="https://img.shields.io/badge/Web-melocil.de-ff69b4?style=flat-square&logo=googlechrome&logoColor=white" alt="melocil.de" /></a>
   <a href="https://github.com/MaxMEllon?tab=followers"><img src="https://img.shields.io/github/followers/MaxMEllon?label=Followers&style=flat-square&logo=github" alt="Followers" /></a>
 </p>
 
