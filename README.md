@@ -1,7 +1,7 @@
 <h2 align="center">Hi there 👋 I'm MaxMEllon</h2>
 
 <p align="center">
-  Web frontend engineer in Tokyo, Japan 🗼 / Vim lover / DJ 🎧
+  Web frontend engineer in Tokyo, Japan 🗼 / Vim lover / DJ 🎧 / VJ 🎨
 </p>
 
 <p align="center">
