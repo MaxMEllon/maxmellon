@@ -25,18 +25,6 @@
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
 </p>
 
-### 📌 Featured Projects
-
-| Project | Description |
-| --- | --- |
-| 🔦 [vim-jsx-pretty](https://github.com/MaxMEllon/vim-jsx-pretty) | JSX and TSX syntax pretty highlighting for Vim. ![stars](https://img.shields.io/github/stars/MaxMEllon/vim-jsx-pretty?style=flat-square&label=%E2%98%85) |
-| 🔥 [redux-action-timing-middleware](https://github.com/MaxMEllon/redux-action-timing-middleware) | A Redux middleware that injects markers for performance profiling. |
-| 🍹 [kajitsu](https://github.com/MaxMEllon/kajitsu) | Source of my blog, [me1on.dev](https://me1on.dev). |
-| ☑️ [ink-checkbox-list](https://github.com/MaxMEllon/ink-checkbox-list) | Checkbox list component for [Ink](https://github.com/vadimdemedes/ink). |
-| 💧 [hydreducer](https://github.com/MaxMEllon/hydreducer) | A reducer for Selective Hydration based on React hooks. |
-| 🔗 [react-tiny-linkify](https://github.com/MaxMEllon/react-tiny-linkify) | Converts text children to anchor tags as a React component (< 1KB). |
-| 🔧 [.dotfiles](https://github.com/MaxMEllon/.dotfiles) | My configuration files (`.zshrc`, `.tmux.conf`, etc.). |
-
 ### 📊 GitHub Stats
 
 <p align="center">
